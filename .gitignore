@@ -1,0 +1,54 @@
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# TravelAgent runtime data (auto-created)
+data/chroma/
+data/*.db
+data/artifacts/*
+!data/artifacts/.gitkeep
+
+# Keep knowledge source tree; ignore generated indexes only
+# (chroma is already ignored above)
+
+# Node / web (Phase 12+)
+web/node_modules/
+web/dist/
+
+# Logs
+*.log

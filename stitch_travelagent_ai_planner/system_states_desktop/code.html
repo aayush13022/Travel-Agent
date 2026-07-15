@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TravelAgent | Japan at Dusk</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e9e8e5",
+                        "surface": "#faf9f6",
+                        "background": "#faf9f6",
+                        "on-surface": "#1a1c1a",
+                        "primary-container": "#1a1e2e",
+                        "tertiary-container": "#1d1f1f",
+                        "on-background": "#1a1c1a",
+                        "on-surface-variant": "#46464c",
+                        "secondary-fixed": "#ffdea5",
+                        "on-primary-fixed-variant": "#424658",
+                        "on-error-container": "#93000a",
+                        "outline": "#77767d",
+                        "surface-variant": "#e3e2e0",
+                        "secondary-container": "#fed488",
+                        "primary": "#030513",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dbdad7",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-primary-fixed": "#171b2b",
+                        "primary-fixed-dim": "#c2c5db",
+                        "surface-container": "#efeeeb",
+                        "on-tertiary-container": "#858687",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "secondary": "#775a19",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f4f3f1",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-tint": "#5a5d70",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#785a1a",
+                        "surface-bright": "#faf9f6",
+                        "primary-fixed": "#dee1f8",
+                        "inverse-on-surface": "#f2f1ee",
+                        "tertiary": "#050606",
+                        "on-primary-container": "#828599",
+                        "inverse-primary": "#c2c5db",
+                        "outline-variant": "#c7c6cd",
+                        "inverse-surface": "#2f312f",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-secondary-fixed": "#261900",
+                        "on-secondary-fixed-variant": "#5d4201"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Playfair Display"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .paper-texture {
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            background-blend-mode: multiply;
+        }
+        .atmospheric-gradient {
+            background: linear-gradient(180deg, rgba(3, 5, 19, 0.05) 0%, rgba(3, 5, 19, 0) 100%);
+        }
+        .transition-soft {
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col paper-texture">
+<!-- Degraded Save Banner -->
+<div class="w-full bg-secondary-container/20 backdrop-blur-sm px-margin-desktop py-2 flex justify-center items-center gap-2 border-b border-on-secondary-container/10 transition-soft" id="sync-banner">
+<span class="material-symbols-outlined text-[16px] text-secondary">cloud_off</span>
+<p class="font-label-caps text-label-caps text-on-secondary-container">Working locally — sync issues detected, but your plan is safe.</p>
+<button class="ml-4 opacity-50 hover:opacity-100 transition-opacity" onclick="this.parentElement.remove()">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Top Navigation Bar -->
+<header class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 transition-all duration-200 ease-in-out">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-unit max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary">TravelAgent</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Destinations</a>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1" href="#">Itineraries</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Journal</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="font-label-caps text-label-caps text-primary">Profile</button>
+</div>
+</nav>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Background Atmospheric Element -->
+<div class="absolute inset-0 z-0 opacity-40 pointer-events-none">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px]"></div>
+<div class="absolute top-[20%] right-[10%] w-[400px] h-[400px] bg-secondary/5 rounded-full blur-[100px]"></div>
+</div>
+<!-- Empty State Container -->
+<section class="relative z-10 w-full max-w-2xl px-margin-mobile text-center py-20">
+<!-- Visual Anchor: Failed Path Illustration -->
+<div class="mb-12 flex justify-center">
+<div class="relative w-48 h-48 border border-primary/10 rounded-full flex items-center justify-center overflow-hidden bg-surface-container-low">
+<!-- Subtle Mesh/Pattern to evoke complexity -->
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, #030513 1px, transparent 0); background-size: 24px 24px;"></div>
+<!-- Broken Path Iconography -->
+<div class="relative flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-[64px] text-primary/20" style="font-variation-settings: 'wght' 100;">map</span>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<span class="material-symbols-outlined text-[48px] text-primary" style="font-variation-settings: 'wght' 200;">route</span>
+</div>
+<!-- "Broken" line element -->
+<div class="absolute w-24 h-[1px] bg-error rotate-45 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-40"></div>
+</div>
+</div>
+</div>
+<!-- Content -->
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">No Path Found</h1>
+<div class="max-w-md mx-auto mb-10">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    The agents couldn't find a path that meets all your constraints. Perhaps the distance is too vast, or the season too fleeting for this specific route.
+                </p>
+</div>
+<!-- CTA -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-caps text-label-caps tracking-widest hover:bg-primary/90 transition-all active:scale-95 flex items-center gap-2">
+                    Adjust request
+                    <span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="bg-surface-container-high text-primary px-8 py-4 rounded-lg font-label-caps text-label-caps tracking-widest hover:bg-surface-variant transition-all active:scale-95 border border-outline/10">
+                    View Constraints
+                </button>
+</div>
+</section>
+<!-- Secondary Guidance: Bento Hints -->
+<section class="relative z-10 w-full max-w-container-max mx-auto px-margin-desktop py-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Hint 1 -->
+<div class="bg-surface-container-low p-gutter rounded-lg border border-primary/5 group hover:border-primary/20 transition-soft">
+<span class="material-symbols-outlined text-primary mb-4 block">event</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Broaden Dates</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Try expanding your window. Some shrines in Nara only open during specific moon phases.</p>
+</div>
+<!-- Hint 2 -->
+<div class="bg-surface-container-low p-gutter rounded-lg border border-primary/5 group hover:border-primary/20 transition-soft">
+<span class="material-symbols-outlined text-primary mb-4 block">commute</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Travel Modes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Include rural bus routes to connect isolated mountain villages in the Japanese Alps.</p>
+</div>
+<!-- Hint 3 -->
+<div class="bg-surface-container-low p-gutter rounded-lg border border-primary/5 group hover:border-primary/20 transition-soft">
+<span class="material-symbols-outlined text-primary mb-4 block">payments</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Flex Budget</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Premium ryokan bookings may require a higher threshold for availability during peak dusk hours.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-desktop py-gutter max-w-container-max mx-auto">
+<div class="flex flex-col mb-6 md:mb-0">
+<span class="font-headline-sm text-headline-sm text-on-primary">TravelAgent</span>
+<span class="font-label-caps text-[10px] text-on-primary-container tracking-[0.2em] uppercase">Japan at Dusk</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-6 md:mb-0">
+<a class="font-label-caps text-label-caps text-on-primary-container hover:text-secondary-fixed-dim transition-colors" href="#">New Plan</a>
+<a class="font-label-caps text-label-caps text-on-primary-container hover:text-secondary-fixed-dim transition-colors" href="#">Export Itinerary</a>
+<a class="font-label-caps text-label-caps text-on-primary-container hover:text-secondary-fixed-dim transition-colors" href="#">Privacy</a>
+<a class="font-label-caps text-label-caps text-on-primary-container hover:text-secondary-fixed-dim transition-colors" href="#">Terms</a>
+</div>
+<p class="font-label-caps text-label-caps text-on-primary-container opacity-80">© 2024 TravelAgent. Curated Precision.</p>
+</div>
+</footer>
+<!-- Micro-interaction for Atmosphere -->
+<script>
+        document.addEventListener('mousemove', (e) => {
+            const blobs = document.querySelectorAll('.bg-primary/5, .bg-secondary/5');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            blobs.forEach((blob, index) => {
+                const speed = (index + 1) * 20;
+                blob.style.transform = `translate(${(x - 0.5) * speed}px, ${(y - 0.5) * speed}px)`;
+            });
+        });
+    </script>
+</body></html>

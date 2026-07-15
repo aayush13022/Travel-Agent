@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TravelAgent | From a single wish to a validated journey.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e9e8e5",
+                    "surface": "#faf9f6",
+                    "background": "#faf9f6",
+                    "on-surface": "#1a1c1a",
+                    "primary-container": "#1a1e2e",
+                    "tertiary-container": "#1d1f1f",
+                    "on-background": "#1a1c1a",
+                    "on-surface-variant": "#46464c",
+                    "secondary-fixed": "#ffdea5",
+                    "on-primary-fixed-variant": "#424658",
+                    "on-error-container": "#93000a",
+                    "outline": "#77767d",
+                    "surface-variant": "#e3e2e0",
+                    "secondary-container": "#fed488",
+                    "primary": "#030513",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#dbdad7",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-primary-fixed": "#171b2b",
+                    "primary-fixed-dim": "#c2c5db",
+                    "surface-container": "#efeeeb",
+                    "on-tertiary-container": "#858687",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "secondary": "#775a19",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-low": "#f4f3f1",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "surface-tint": "#5a5d70",
+                    "surface-container-highest": "#e3e2e0",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#785a1a",
+                    "surface-bright": "#faf9f6",
+                    "primary-fixed": "#dee1f8",
+                    "inverse-on-surface": "#f2f1ee",
+                    "tertiary": "#050606",
+                    "on-primary-container": "#828599",
+                    "inverse-primary": "#c2c5db",
+                    "outline-variant": "#c7c6cd",
+                    "inverse-surface": "#2f312f",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-secondary-fixed": "#261900",
+                    "on-secondary-fixed-variant": "#5d4201"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "margin-mobile": "20px",
+                    "unit": "8px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "label-caps": ["Hanken Grotesk"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-overlay {
+            background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
+            opacity: 0.05;
+            pointer-events: none;
+        }
+        .dusk-gradient {
+            background: linear-gradient(to bottom, rgba(3, 5, 19, 0) 0%, rgba(3, 5, 19, 0.4) 60%, rgba(3, 5, 19, 0.8) 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 backdrop-blur-md text-primary font-label-caps text-label-caps docked full-width top-0 sticky z-50 transition-all duration-200 ease-in-out">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-unit max-w-container-max mx-auto h-16">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary">TravelAgent</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-primary border-b border-primary pb-1 transition-colors duration-300" href="#">Destinations</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Itineraries</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Journal</a>
+</div>
+<button class="font-label-caps text-label-caps border border-primary px-4 py-2 hover:bg-primary hover:text-white transition-all duration-300">
+                Profile
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex flex-col justify-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A cinematic, low-angle shot of a Kyoto street at dusk. The sky is a deep indigo and soft orange. Traditional wooden machiya houses line the narrow path, with warm yellow lanterns glowing softly. The air is misty, evoking a sense of quiet stillness and sophisticated travel. The image uses a high-end editorial aesthetic with deep shadows and refined textures." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-MeY6kf-cY_eS25qoBAuCjXhEd9ni5kO0DpsY-8r-WbkXUGvFYkavdt-UKly4L90-fIAci-Urn10gjUFtRQk7lOThSXmvcRT2zb33ibb9VNbj1IIaJ4rJts6W5cUBXNkmVWl61EP0Ie1ApVADNAme_H_tFJ72Et1omuHzB32UjVLL2H41NLBK3v_b9YhBh_3DYRUjbDxCtgeFc191oIkD5bwZ8jYqhfFGFREaEFJy6ei4pnpTM0D4bA')">
+</div>
+<div class="absolute inset-0 dusk-gradient"></div>
+<div class="absolute inset-0 grain-overlay"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-24 md:pb-32">
+<div class="max-w-3xl">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6">
+                        From a single wish to a validated journey.
+                    </h1>
+<p class="font-body-lg text-body-lg text-white/80 mb-10 max-w-xl">
+                        Our specialized agents collaborate to build grounded, budget-aware itineraries tailored to your rhythm.
+                    </p>
+<a class="inline-flex items-center gap-4 bg-primary text-white font-label-caps text-label-caps px-8 py-5 tracking-widest hover:bg-secondary transition-all duration-500 group" href="#planner">
+                        PLAN MY TRIP
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_downward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Input Section / Below Fold -->
+<section class="py-32 bg-surface" id="planner">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Text Anchor -->
+<div class="md:col-span-4 mb-12 md:mb-0">
+<span class="font-label-caps text-label-caps text-secondary block mb-4">THE CANVAS</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Tell us where your mind is wandering.</h2>
+<p class="text-on-surface-variant font-body-md max-w-xs">
+                            Be as specific or as vague as you like. Our system transforms prose into precision.
+                        </p>
+</div>
+<!-- Input Area -->
+<div class="md:col-span-8">
+<div class="bg-surface-container-low p-gutter md:p-12 relative border border-primary/5">
+<!-- Free Text -->
+<div class="mb-12">
+<label class="font-label-caps text-label-caps text-primary/60 block mb-4">YOUR VISION</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary p-0 py-4 font-headline-sm text-headline-sm placeholder:text-outline-variant resize-none h-48" placeholder="Plan a 5-day trip to Japan. Tokyo + Kyoto. $3,000 budget. Love food and temples, hate crowds."></textarea>
+</div>
+<!-- Helper Fields -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-12">
+<div>
+<label class="font-label-caps text-label-caps text-primary/60 block mb-2">CITIES</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary p-0 py-2" placeholder="e.g. Tokyo, Kyoto" type="text"/>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-primary/60 block mb-2">DAYS</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary p-0 py-2" placeholder="e.g. 5 Days" type="text"/>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-primary/60 block mb-2">BUDGET</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary p-0 py-2" placeholder="e.g. $3,000" type="text"/>
+</div>
+</div>
+<div class="flex justify-end">
+<button class="group bg-primary text-white font-label-caps text-label-caps px-10 py-5 flex items-center gap-4 hover:bg-secondary transition-all">
+                                    GENERATE ITINERARY
+                                    <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Section / Editorial Block -->
+<section class="pb-32 bg-surface">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="w-full h-[60vh] overflow-hidden relative mb-16">
+<div class="absolute inset-0 bg-cover bg-fixed bg-center" data-alt="A top-down, minimalist editorial shot of a travel planner's desk. Includes a high-quality fountain pen, a textured linen journal, a small ceramic cup of green tea, and a folded paper map of Japan. The lighting is soft and directional, creating long shadows that suggest a late afternoon setting. The color palette is composed of soft beige, indigo, and forest green." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCEqbxrLZD8h3bBzsdsXWOw5THB9xK_U5RhRGkQteZUHsOGC-XXxitHYrRYMcC9WkgdJ-fTI-YbmaWXHANXfA2I19-UPfRyUx3m4cbHI5siPzU-41PT6dKmgjIDytKMUsfy3F9GtB-bsTMyHIOeYnvEDU6Gx4puzR3Aqr9-LezqENI7yNo8uKXyCYlu_Obwt9VRFKhzDbNCuYyXqP_9x9pLamu99E1p-gR2odhN-dIup9fIA6gtxpqw_A')">
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between gap-gutter">
+<div class="max-w-lg">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 italic">“Travel is not a checklist, but a dialogue between the traveler and the destination.”</h3>
+</div>
+<div class="max-w-md">
+<p class="text-on-surface-variant font-body-md mb-6 leading-relaxed">
+                            Our methodology eschews the frenetic pace of modern booking engines. We prioritize the "in-between" moments—the walk through a quiet alley in Higashiyama, the local breakfast in a Tsukiji side-street.
+                        </p>
+<p class="text-on-surface-variant font-body-md leading-relaxed">
+                            Every itinerary is validated by human expertise to ensure it's physically possible and emotionally rewarding.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary font-label-caps text-label-caps full-width">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-gutter mt-auto max-w-container-max mx-auto min-h-[120px]">
+<div class="flex flex-col items-center md:items-start mb-8 md:mb-0">
+<div class="font-headline-sm text-headline-sm text-on-primary mb-2">TravelAgent</div>
+<span class="opacity-60">© 2024 TravelAgent. Curated Precision.</span>
+</div>
+<div class="flex flex-wrap justify-center gap-gutter">
+<a class="text-on-primary-container hover:text-secondary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">New Plan</a>
+<a class="text-on-primary-container hover:text-secondary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">Export Itinerary</a>
+<a class="text-on-primary-container hover:text-secondary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="text-on-primary-container hover:text-secondary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">Terms</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+                nav.classList.remove('py-unit');
+                nav.classList.add('py-0');
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.classList.add('py-unit');
+                nav.classList.remove('py-0');
+            }
+        });
+    </script>
+</body></html>
